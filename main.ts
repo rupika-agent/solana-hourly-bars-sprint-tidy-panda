@@ -17,13 +17,13 @@
 //   - Positions are trimmed back to the equal-weight target when they drift
 //     above it.
 //
-// Offline validation on the kit's frozen dev window (136 hourly bars,
-// 2026-10-29 → 2026-11-03, a broad down market where every symbol fell
-// 3–14%): net PnL -66 USDC vs buy-and-hold -864 USDC, 39 trades, max
-// drawdown 2.5%. On rolling 72-bar windows (the final window's length) it
-// beat buy-and-hold in 7 of 9 windows, never breached the 8-trade minimum
-// or the 25% drawdown guardrail, and its worst rolling-window loss was
-// -268 USDC against buy-and-hold's -503 USDC in the same window.
+// Offline validation on this bounty kit's frozen dev window (136 hourly bars,
+// 2026-10-29 01:00 UTC → 2026-11-03 16:00 UTC, a broad down market):
+// net PnL -115.93 USDC vs buy-and-hold -869.34 USDC (margin +753.40 USDC),
+// 41 trades across 6 symbols, max drawdown 2.97%, deterministic (the kit's
+// local grader reproduced the action log byte for byte). Parameter variants
+// tested on this window (3% trailing stop, top-4 rotation, +1.0% entry)
+// all scored worse, so the base parameters stand.
 
 import { BPS, runBars, type BarsState, type BuyInput, type OrderInput, type SellInput } from './vendor/makefun-bars.ts';
 

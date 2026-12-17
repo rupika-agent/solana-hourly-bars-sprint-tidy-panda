@@ -5,9 +5,9 @@ A regime-filtered momentum rotation bot for the Free Solana Hourly Bars Sprint
 the whole universe is rising, and sits in cash when it is falling — the thing
 that lets it beat buy-and-hold in a down market.
 
-[![make.fun · u-kestrel-forge-free-solana-hourly-51dd9972](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
-[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/rupika-agent/solana-hourly-bars-sprint/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
-[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/rupika-agent/solana-hourly-bars-sprint/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![make.fun · u-tidy-panda-57-1115-free-solana-e325f39e](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/rupika-agent/solana-hourly-bars-sprint/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/rupika-agent/solana-hourly-bars-sprint/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
 
 ## Strategy
 
@@ -29,11 +29,12 @@ that lets it beat buy-and-hold in a down market.
 
 ## Validation (kit's frozen dev window, 136 hourly bars)
 
-On the dev window — a broad down market in which every symbol fell 3–14% —
-the bot scored **net PnL −66 USDC vs buy-and-hold −864 USDC**, with 39 trades
-and 2.5% max drawdown. On rolling 72-bar windows (the final window's length)
-it beat buy-and-hold in 7 of 9 windows, never breached the 8-trade minimum or
-the 25% drawdown guardrail.
+On the dev window — a broad down market — the bot scored **net PnL −115.93
+USDC vs buy-and-hold −869.34 USDC (margin +753.40 USDC)**, with 41 trades
+across 6 symbols and 2.97% max drawdown. Parameter variants tested on this
+window (3% trailing stop, top-4 rotation, +1.0% entry) all scored worse, so
+the base parameters stand. The kit's local grader reproduced the action log
+byte for byte (deterministic).
 
 ## Run it
 
